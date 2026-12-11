@@ -1,54 +1,60 @@
-# SUMSKI Madrid Setup — Independent Field Test
+# SUMSKI Madrid — Independent Android Auto Field Test
 **Deutsch · English · Español · Português · Русский · Italiano**
 
-Official project information and live test-place availability:
-https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/
+**Updated / Stand: 2026-12-11.** [Official live test page / Live-Testseite](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/).
 
-This public repository contains project information only. The app is currently in German. There is exactly **one free field-test place in total**, shared worldwide. Check the live page for current availability. No independent field-test success is claimed here. This is a test invitation, not a sales launch.
+One free independent test place worldwide. This repository provides project information, not APKs or personal device logs. The broader project concerns original wireless Android Auto on Xiaomi 18 Pro Max China, not a particular car brand. The currently deployed reservation form is still specifically for the Ford Explorer EV (2025) with an already configured phone on firmware 031. Other compatible vehicles are of interest, but are not yet accepted by that form. No claim is made that the live portal or ZIP has been changed by this documentation update.
 
-Tested kernel · `6.18.21-android17-5-g805aa6adea19-abogki576585092-4k`
+| Status | Evidence |
+| --- | --- |
+| Device | Xiaomi 18 Pro Max China (madrid / M154FF), Android 17, locked bootloader |
+| OS4.0.31.0.XEOCNXM (031) | Owner's successful wireless Android Auto vehicle test, 30 November 2026; physical AI button opens ChatGPT |
+| OS4.0.36.0.XEOCNXM (036) | Installed on owner's device on 11 December; same kernel fingerprint; root session and Button Switch 0.7 confirmed; AI button restored according to owner; Android Auto system integration and vehicle test still pending |
+| Independent test | No confirmed result; live API on 11 December reports released, available, not claimed, service not started |
+| Current download | Vehicle-test instructions in German and English, no installation required, as described by the live page. Not the historical 450 MB setup archive. Current ZIP contents and checksum not independently revalidated. |
+| Feedback | Manual via protected test service; automatic feedback is disabled in current live status |
+| Reservation | Expires after 24 hours if no download begins; after download starts, remains reserved for feedback, according to the live page |
+
+Tested kernel (031 and observed 036): `6.18.21-android17-5-g805aa6adea19-abogki576585092-4k`.
 
 ## Deutsch
 
-**Praxistest vom 30. November 2026.** Android Auto funktioniert im getesteten Fahrzeug mit HyperOS `OS4.0.31.0.XEOCNXM` wieder. Die physische KI-Taste am Xiaomi öffnet ChatGPT. Für weitere Fahrzeugmodelle steht die Bestätigung aus. Der unabhängige Feldtest steht ebenfalls noch aus.
+Android Auto funktionierte am 30. November 2026 mit HyperOS 031 kabellos im getesteten Fahrzeug. Weitere Fahrzeugmodelle und ein unabhängiger Test bleiben offen. HyperOS 036 ist am eigenen Gerät installiert; die KI-Taste wurde wiederhergestellt. Android Auto auf 036 ist noch nicht im Fahrzeug bestätigt.
 
-SUMSKI Madrid Setup sucht einen unabhängigen Tester für das **Xiaomi 18 Pro Max China (madrid)**. Zwölf geführte Einrichtungsschritte, Android Auto, automatische Statusmeldungen und eigene Feedbackmöglichkeit. Genau ein kostenloser Testplatz weltweit; aktuelle Verfügbarkeit auf der Testseite. Die App ist auf Deutsch und auf unterstützte Firmware-/Kernelstände beschränkt. Temporäres Root muss nach vollständigem Neustart erneut hergestellt werden. Unterstützung gilt bis zur ersten erfolgreichen Inbetriebnahme. Ein späterer kostenpflichtiger Verkauf benötigt eine separate Freigabe.
-[Informationen und Voraussetzungen](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/)
+Gesucht ist ein unabhängiger Tester mit bereits funktionierend eingerichteter originaler kabelloser Android-Auto-Verbindung auf dem Xiaomi 18 Pro Max China. Der **aktuelle öffentliche Test** ist ein Fahrzeugtest im Stand, keine Erstinstallation: Verbindung ohne USB/Adapter und automatische Wiederverbindung nach erneutem Fahrzeugstart prüfen. Die Live-Seite verlangt derzeit 031 und Ford Explorer EV (2025). Ein kostenloser Platz; ohne Download wird die Reservierung nach 24 Stunden frei. Rückmeldung manuell im geschützten Testservice. Keine neue Installation erforderlich. [Teilnahmebedingungen](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/)
 
 ## English
 
-**Field test, 30 November 2026.** With `OS4.0.31.0.XEOCNXM`, Android Auto works again in the vehicle tested. The Xiaomi’s physical AI button opens ChatGPT. Tests with other vehicle models and the independent field test are still pending.
+Wireless Android Auto worked in the owner's vehicle on 30 November 2026 with HyperOS 031. Other vehicles and an independent result remain unverified. HyperOS 036 is installed on the owner's phone; the AI button has been restored. Android Auto on 036 is not yet confirmed in a vehicle.
 
-SUMSKI Madrid Setup seeks an independent tester for the **Xiaomi 18 Pro Max China (madrid)**. Twelve guided setup steps, Android Auto, automatic status reports and a feedback option. Exactly one free test place worldwide; check live availability on the test page. The app is in German and limited to supported firmware/kernel versions. Temporary root must be restored after a full reboot. Assistance lasts until the first successful setup. A future paid launch requires separate approval.
-[Information and requirements](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/en)
+The current free test is a parked-vehicle check for an already configured Xiaomi 18 Pro Max China: connect without USB or an adapter, then verify automatic reconnection after the next vehicle start. The live form currently requires firmware 031 and a Ford Explorer EV (2025). One place worldwide; reservation expires after 24 hours without a download. Submit feedback manually through the protected service. No new installation is required. [Live requirements](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/)
 
 ## Español
 
-**Prueba del 30 de noviembre de 2026.** Con `OS4.0.31.0.XEOCNXM`, Android Auto vuelve a funcionar en el vehículo probado. El botón físico de IA del Xiaomi abre ChatGPT. Quedan pendientes las pruebas con otros modelos de vehículo y la prueba independiente.
+Android Auto inalámbrico funcionó en el vehículo del propietario el 30 de noviembre de 2026 con HyperOS 031. Faltan pruebas independientes y en otros vehículos. HyperOS 036 está instalado y el botón de IA se ha recuperado; Android Auto en 036 aún no se ha confirmado en el vehículo.
 
-SUMSKI Madrid Setup busca un probador independiente para el **Xiaomi 18 Pro Max China (madrid)**. Doce pasos guiados, Android Auto, informes automáticos de estado y opción de enviar comentarios. Una única plaza gratuita en todo el mundo; consulta la disponibilidad en la página. Aplicación en alemán, limitada a versiones compatibles de firmware/kernel. El root temporal debe restablecerse tras un reinicio completo. Asistencia hasta la primera puesta en marcha exitosa. Una futura venta de pago requiere una autorización independiente.
-[Información y requisitos](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/es)
+La prueba gratuita actual se realiza con el vehículo estacionado y un Xiaomi 18 Pro Max China ya configurado: conexión sin USB ni adaptador y reconexión automática tras volver a arrancar el vehículo. El formulario actual exige 031 y Ford Explorer EV (2025). Una plaza; la reserva caduca a las 24 horas si no se inicia la descarga. Los resultados se envían manualmente mediante el servicio protegido. No es necesaria una instalación nueva. [Requisitos actuales](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/)
 
 ## Português
 
-**Teste de 30 de novembro de 2026.** Com `OS4.0.31.0.XEOCNXM`, o Android Auto voltou a funcionar no veículo testado. O botão físico de IA do Xiaomi abre o ChatGPT. Os testes com outros modelos de veículo e o teste independente continuam pendentes.
+O Android Auto sem fios funcionou no veículo do proprietário em 30 de novembro de 2026 com HyperOS 031. Os testes independentes e em outros veículos continuam pendentes. HyperOS 036 está instalado e o botão de IA foi recuperado; o Android Auto em 036 ainda não foi confirmado no veículo.
 
-O SUMSKI Madrid Setup procura um testador independente para o **Xiaomi 18 Pro Max China (madrid)**. Doze etapas guiadas, Android Auto, relatórios automáticos de status e opção de enviar feedback. Uma única vaga gratuita no mundo; consulte a disponibilidade na página. Aplicativo em alemão, limitado às versões compatíveis de firmware/kernel. O root temporário precisa ser restabelecido após reinicialização completa. Assistência até a primeira configuração bem-sucedida. Uma futura venda paga depende de autorização separada.
-[Informações e requisitos](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/pt)
+O teste gratuito atual é realizado com o veículo estacionado e um Xiaomi 18 Pro Max China já configurado: ligação sem USB nem adaptador e reconexão automática após ligar novamente o veículo. O formulário atual exige 031 e Ford Explorer EV (2025). Uma vaga; a reserva expira após 24 horas sem início do download. O feedback é enviado manualmente pelo serviço protegido. Não é necessária uma nova instalação. [Requisitos atuais](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/)
 
 ## Русский
 
-**Проверка 30 ноября 2026 года.** С прошивкой `OS4.0.31.0.XEOCNXM` Android Auto снова работает в проверенном автомобиле. Физическая кнопка ИИ на смартфоне Xiaomi открывает ChatGPT. Проверки на других моделях автомобилей и независимое тестирование ещё предстоят.
+Беспроводной Android Auto работал в автомобиле владельца 30 ноября 2026 года на HyperOS 031. Независимый тест и проверка на других автомобилях ещё не завершены. HyperOS 036 установлен, работа кнопки ИИ восстановлена; Android Auto на 036 ещё не подтверждён в автомобиле.
 
-SUMSKI Madrid Setup ищет независимого тестировщика для **Xiaomi 18 Pro Max China (madrid)**. Двенадцать шагов настройки, Android Auto, автоматические отчёты о состоянии и возможность отправлять отзывы. Всего одно бесплатное место во всём мире; актуальная доступность указана на странице. Приложение на немецком, только для поддерживаемых версий прошивки и ядра. Временный root нужно восстанавливать после полной перезагрузки. Помощь предоставляется до первой успешной настройки. Будущая платная продажа требует отдельного разрешения.
-[Информация и требования](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/ru)
+Текущий бесплатный тест проводится на стоящем автомобиле с уже настроенным Xiaomi 18 Pro Max China: подключение без USB и адаптера и автоматическое переподключение после следующего запуска автомобиля. Действующая форма требует 031 и Ford Explorer EV (2025). Одно место; без начала загрузки бронь истекает через 24 часа. Результат отправляется вручную через защищённый сервис. Новая установка не требуется. [Условия участия](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/)
 
 ## Italiano
 
-**Prova del 30 novembre 2026.** Con `OS4.0.31.0.XEOCNXM`, Android Auto è tornato a funzionare nel veicolo provato. Il tasto fisico IA dello Xiaomi apre ChatGPT. Restano da effettuare le prove con altri modelli di veicolo e il test indipendente.
+Android Auto wireless ha funzionato nel veicolo del proprietario il 30 novembre 2026 con HyperOS 031. Restano da verificare altri veicoli e il test indipendente. HyperOS 036 è installato e il tasto IA è stato ripristinato; Android Auto su 036 non è ancora confermato nel veicolo.
 
-SUMSKI Madrid Setup cerca un tester indipendente per **Xiaomi 18 Pro Max China (madrid)**. Dodici passaggi guidati, Android Auto, segnalazioni automatiche dello stato e possibilità di inviare feedback. Un solo posto gratuito in tutto il mondo; verifica la disponibilità sulla pagina. App in tedesco, limitata alle versioni firmware/kernel supportate. Il root temporaneo va ripristinato dopo un riavvio completo. Assistenza fino alla prima configurazione riuscita. Una futura vendita a pagamento richiede un'autorizzazione separata.
-[Informazioni e requisiti](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/it)
+Il test gratuito attuale si svolge a veicolo fermo con uno Xiaomi 18 Pro Max China già configurato: collegamento senza USB o adattatore e riconnessione automatica al successivo avvio del veicolo. Il modulo attuale richiede 031 e Ford Explorer EV (2025). Un solo posto; la prenotazione scade dopo 24 ore senza avvio del download. Il feedback viene inviato manualmente attraverso il servizio protetto. Non serve una nuova installazione. [Requisiti attuali](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/)
 
-## Scope
-Compatibility is restricted to the documented supported device, firmware and kernel versions. No promise is made for other devices, future updates, Google Wallet payments or Hey Google. Planned commercial distribution does not include personal installation assistance. No additional free retailer downloads are offered.
+## Scope and limitations
+
+Only the documented evidence is claimed. No full independent setup, support for every vehicle, confirmed Android Auto integration on 036, Hey Google, Wallet payments, or parked video playback is promised. Do not update firmware, modify phone settings or install software solely for this test. Test while parked. No sales launch, paid advertising or additional free retailer downloads are authorized by this update. Do not publish personal device logs or account data.
+
+A separate full first-installation test of the legacy setup package remains pending. It is not the currently advertised vehicle test.
