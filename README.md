@@ -12,7 +12,7 @@ One free independent test place worldwide. This repository provides project info
 | OS4.0.36.0.XEOCNXM (036) | Installed on owner's device on 11 December; same kernel fingerprint; root session and Button Switch 0.7 confirmed; AI button restored according to owner; Android Auto system integration and vehicle test still pending |
 | Independent test | No confirmed result; live API on 11 December reports released, available, not claimed, service not started |
 | Current download | Vehicle-test instructions in German and English, no installation required, as described by the live page. Not the historical 450 MB setup archive. Current ZIP contents and checksum not independently revalidated. |
-| Feedback | Manual via protected test service; automatic feedback is disabled in current live status |
+| Feedback | Manual via protected test service (currently German only); two separate results for projection and reconnection. DE/EN/RU invitation pages verified reachable. Automatic feedback is disabled in current live status. |
 | Reservation | Expires after 24 hours if no download begins; after download starts, remains reserved for feedback, according to the live page |
 
 [Bilingual reference vehicle-test protocol and result template](VEHICLE_TEST_DE_EN.md). This is documentation, not a second reservation or a replacement for the portal's gated ZIP.
