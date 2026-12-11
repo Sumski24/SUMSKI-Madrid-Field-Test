@@ -15,6 +15,8 @@ One free independent test place worldwide. This repository provides project info
 | Feedback | Manual via protected test service; automatic feedback is disabled in current live status |
 | Reservation | Expires after 24 hours if no download begins; after download starts, remains reserved for feedback, according to the live page |
 
+[Bilingual reference vehicle-test protocol and result template](VEHICLE_TEST_DE_EN.md). This is documentation, not a second reservation or a replacement for the portal's gated ZIP.
+
 Tested kernel (031 and observed 036): `6.18.21-android17-5-g805aa6adea19-abogki576585092-4k`.
 
 ## Deutsch
