@@ -3,7 +3,7 @@
 
 **Updated / Stand: 2026-12-14.** [Official live test page / Live-Testseite](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/).
 
-One free independent test place worldwide. This repository provides project information, not APKs or personal device logs. The broader project concerns original wireless Android Auto on Xiaomi 18 Pro Max China, not a particular car brand. The currently deployed reservation form is still specifically for the Ford Explorer EV (2025) with an already configured phone on firmware 031. Other compatible vehicles are of interest, but are not yet accepted by that form. No claim is made that the live portal or ZIP has been changed by this documentation update.
+One free independent test place worldwide. This repository provides project information, not APKs or personal device logs. The broader project concerns original wireless Android Auto on Xiaomi 18 Pro Max China, not a particular car brand. The currently deployed reservation form is still specifically for the Ford Explorer EV (2025) with an already configured phone on firmware 031. Other compatible vehicles are of interest, but are not yet accepted by that form. The tester ZIP was updated on 14 December 2026.
 
 | Status | Evidence |
 | --- | --- |
@@ -11,7 +11,7 @@ One free independent test place worldwide. This repository provides project info
 | OS4.0.31.0.XEOCNXM (031) | Owner's successful wireless Android Auto vehicle test, 30 November 2026; physical AI button opens ChatGPT |
 | OS4.0.36.0.XEOCNXM (036) | Installed on owner's device on 11 December; same kernel fingerprint; root session and Button Switch 0.7 confirmed; AI button restored according to owner; on 14 December the owner reported that Android Auto worked again after updating the integration (Fusion app 0.12). Automatic reconnection after the next vehicle start has yet to be verified |
 | Independent test | No confirmed result; live API on 11 December reports released, available, not claimed, service not started |
-| Current download | Vehicle-test instructions in German and English, no installation required, as described by the live page. Not the historical 450 MB setup archive. Current ZIP contents and checksum not independently revalidated. |
+| Current download | The reserved tester package includes the German and English vehicle-test guides and the optional SUMSKI Button Switch 0.12 APK. No app installation is required for the .031 vehicle test. |
 | Feedback | Manual via protected test service (currently German only); two separate results for projection and reconnection. DE/EN/RU invitation pages verified reachable. Automatic feedback is disabled in current live status. |
 | Reservation | Expires after 24 hours if no download begins; after download starts, remains reserved for feedback, according to the live page |
 
@@ -20,6 +20,8 @@ One free independent test place worldwide. This repository provides project info
 Tested kernel (031 and observed 036): `6.18.21-android17-5-g805aa6adea19-abogki576585092-4k`.
 
 ## Deutsch
+
+**Im geschützten Testpaket:** SUMSKI Button Switch 0.12 unterstützt Tastenbelegungen für ChatGPT, MiCTS (Circle to Search) und Screenshots. Auf Madrid .036 mit bestehender Root-Freigabe prüft die App die Android-Auto-Einbindung. Beim bekannten Registrierungsfehler bietet sie einen bestätigungspflichtigen Soft-Reboot an und prüft nach dem Entsperren erneut. Das Ergebnis lässt sich als Bericht teilen.
 
 Android Auto funktionierte am 30. November 2026 mit HyperOS 031 kabellos im getesteten Fahrzeug. Weitere Fahrzeugmodelle und ein unabhängiger Test bleiben offen. HyperOS 036 ist am eigenen Gerät installiert; die KI-Taste wurde wiederhergestellt. Am 14. Dezember meldete der Betreiber, dass Android Auto auf .036 nach dem Update der Einbindung wieder funktioniert (Fusion-App 0.12). Die automatische Wiederverbindung nach dem nächsten Fahrzeugstart ist noch offen.
 
