@@ -3,6 +3,8 @@
 
 **Updated / Stand: 2026-12-15.** [Official live test page / Live-Testseite](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/).
 
+**Button Switch 0.14 · 15 December 2026.** The new diagnostic checks the ChatGPT and Gemini packages, the configured Google voice service, the Google Hotword Enabler module status and the reported hotword permission. On the owner’s Xiaomi 18 Pro Max China running OS4.0.36.0.XEOCNXM, the Gemini “Hey Google” switch was on at 20:54 (Vienna). Voice recognition and hands-free launch still require a separate observation. The field-test invitation lists optional Button Switch 0.12. Participation requires no app installation.
+
 One free independent test place worldwide. This repository provides project information, not APKs or personal device logs. The broader project concerns original wireless Android Auto on Xiaomi 18 Pro Max China, not a particular car brand. The currently deployed reservation form is still specifically for the Ford Explorer EV (2025) with an already configured phone on firmware OS4.0.36.0.XEOCNXM. Other compatible vehicles are of interest, but are not yet accepted by that form. The tester ZIP includes the guides for OS4.0.36.0.XEOCNXM.
 
 | Status | Evidence |
