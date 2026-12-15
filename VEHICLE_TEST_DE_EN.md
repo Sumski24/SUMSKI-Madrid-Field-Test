@@ -1,16 +1,16 @@
 # Fahrzeugtest / Vehicle test — SUMSKI Madrid
-Stand / Updated: 2026-12-11
+Stand / Updated: 2026-12-15
 
 ## Geltungsbereich / Scope
 
-Dieses Protokoll dient ausschließlich der Prüfung einer bereits eingerichteten, originalen kabellosen Android-Auto-Verbindung im Stand. Es ist keine Installations-, Root- oder Update-Anleitung. Das Projekt ist nicht auf eine Fahrzeugmarke beschränkt. Die derzeit veröffentlichte Reservierungsseite akzeptiert weiterhin ausschließlich HyperOS 031 und Ford Explorer EV (2025); diese Vorlage erweitert das Formular nicht. HyperOS 036 bleibt bis zur bestätigten Systemintegration und zum Fahrzeugtest des Betreibers ungeprüft.
+Dieses Protokoll dient ausschließlich der Prüfung einer bereits eingerichteten, originalen kabellosen Android-Auto-Verbindung im Stand. Es ist keine Installations-, Root- oder Update-Anleitung. Das Projekt ist nicht auf eine Fahrzeugmarke beschränkt. Der Einzeltest gilt für OS4.0.36.0.XEOCNXM und den Ford Explorer EV (2025). Markus bestätigt die kabellose Anzeige im eigenen Fahrzeug. Die unabhängige Bestätigung beider Kriterien steht aus.
 
-This protocol only checks an existing original wireless Android Auto connection while parked. It is not a setup, root or firmware-update guide. The project is not tied to a car brand. The currently deployed reservation form still accepts only HyperOS 031 and Ford Explorer EV (2025); this document does not change it. Firmware 036 remains unverified pending the owner's system-integration and vehicle test.
+This protocol only checks an existing original wireless Android Auto connection while parked. It is not a setup, root or firmware-update guide. The project is not tied to a car brand. This field test is for OS4.0.36.0.XEOCNXM and the 2025 Ford Explorer EV. The owner confirms wireless projection in his vehicle. Independent confirmation of both checks is pending.
 
 ## Voraussetzungen / Requirements
 
 - Xiaomi 18 Pro Max China, madrid/M154FF, locked bootloader, Android 17.
-- Confirmed reference firmware / bestätigte Referenz: OS4.0.31.0.XEOCNXM.
+- Confirmed reference firmware / bestätigte Referenz: OS4.0.36.0.XEOCNXM.
 - Reference kernel / Referenzkernel: 6.18.21-android17-5-g805aa6adea19-abogki576585092-4k.
 - Bereits eingerichtetes originales Android Auto; Fahrzeug unterstützt kabelloses Android Auto / original Android Auto already configured; vehicle supports wireless Android Auto.
 - Keine neue Installation, kein Firmwarewechsel, kein Adapter, kein USB für den Verbindungstest / no new installation, firmware change, adapter or USB connection for the test.
