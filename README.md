@@ -1,4 +1,4 @@
-# SUMSKI Madrid — Independent Android Auto Field Test
+# Xiaomi 18 Pro Max China ROM: wireless Android Auto field test (SUMSKI Madrid)
 **Deutsch · English · Español · Português · Русский · Italiano**
 
 **Updated / Stand: 2026-12-16.** [Official live test page / Live-Testseite](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/).
@@ -22,6 +22,8 @@ Tested kernel (036): `6.18.21-android17-5-g805aa6adea19-abogki576585092-4k`.
 
 ## Deutsch
 
+**Vor einem HyperOS-Update:** Der Eigenversuch gilt für OS4.0.36.0.XEOCNXM. Wenn du auf Android Auto angewiesen bist, prüfe vor dem Update den Projektstand für die genaue Zielversion. Bei einem neuen Build sind die kabellose Anzeige und die Wiederverbindung nach dem nächsten Fahrzeugstart getrennt zu bestätigen.
+
 **Im geschützten Testpaket:** Button Switch 0.14 liegt als deutsche, englische und russische APK bei. Wähle eine Sprachfassung. Die App unterstützt Tastenbelegungen für ChatGPT, MiCTS (Circle to Search) und Screenshots. Auf Madrid .036 mit bestehender Root-Freigabe prüft die App die Android-Auto-Einbindung. Beim bekannten Registrierungsfehler bietet sie einen bestätigungspflichtigen Soft-Reboot an und prüft nach dem Entsperren erneut. Das Ergebnis lässt sich als Bericht teilen.
 
 Weitere Fahrzeugmodelle und ein unabhängiger Test bleiben offen. HyperOS 036 ist am eigenen Gerät installiert; die KI-Taste wurde wiederhergestellt. Am 14. Dezember meldete der Betreiber, dass Android Auto auf .036 nach dem Update der Einbindung wieder funktioniert (Fusion-App 0.12). Die automatische Wiederverbindung nach dem nächsten Fahrzeugstart ist noch offen.
@@ -30,11 +32,15 @@ Gesucht ist ein unabhängiger Tester mit bereits funktionierend eingerichteter o
 
 ## English
 
+**Before a HyperOS update:** The owner's result applies to OS4.0.36.0.XEOCNXM. If you rely on Android Auto, check the exact target build against the current project notes before updating. For a new build, record wireless display and automatic reconnection after the next vehicle start separately.
+
 Other vehicles and an independent result remain unverified. HyperOS 036 is installed on the owner's phone; the AI button has been restored. On 14 December the owner reported that Android Auto worked again on 036 after updating the integration (Fusion app 0.12). Automatic reconnection after the next vehicle start is still unverified.
 
 The current free test is a parked-vehicle check for an already configured Xiaomi 18 Pro Max China: connect without USB or an adapter, then verify automatic reconnection after the next vehicle start. The live form currently requires firmware OS4.0.36.0.XEOCNXM and a Ford Explorer EV (2025). One place worldwide; reservation expires after 24 hours without a download. Submit feedback manually through the protected service. No new installation is required. [Live requirements](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/)
 
 ## Español
+
+Antes de actualizar HyperOS, comprueba los resultados de la versión de destino. La prueba del propietario corresponde a OS4.0.36.0.XEOCNXM. En cada versión se comprueban por separado la proyección inalámbrica y la reconexión automática tras volver a arrancar el vehículo.
 
 Faltan pruebas independientes y en otros vehículos. HyperOS 036 está instalado y el botón de IA se ha recuperado; el 14 de diciembre el propietario confirmó que Android Auto volvía a funcionar en 036 tras actualizar la integración (Fusion 0.12). Falta comprobar la reconexión automática tras volver a arrancar el vehículo.
 
@@ -42,17 +48,23 @@ La prueba gratuita actual se realiza con el vehículo estacionado y un Xiaomi 18
 
 ## Português
 
+Antes de atualizar o HyperOS, consulte os resultados da versão de destino. O teste do proprietário refere-se à OS4.0.36.0.XEOCNXM. Em cada versão, a projeção sem fios e a reconexão automática após o próximo arranque do veículo são avaliadas separadamente.
+
 Os testes independentes e em outros veículos continuam pendentes. HyperOS 036 está instalado e o botão de IA foi recuperado; em 14 de dezembro o proprietário confirmou que o Android Auto voltou a funcionar em 036 após atualizar a integração (Fusion 0.12). Falta verificar a reconexão automática após o próximo arranque do veículo.
 
 O teste gratuito atual é realizado com o veículo estacionado e um Xiaomi 18 Pro Max China já configurado: ligação sem USB nem adaptador e reconexão automática após ligar novamente o veículo. O formulário atual exige 036 e Ford Explorer EV (2025). Uma vaga; a reserva expira após 24 horas sem início do download. O feedback é enviado manualmente pelo serviço protegido. Não é necessária uma nova instalação. [Requisitos atuais](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/)
 
 ## Русский
 
+**Перед обновлением HyperOS:** Результат владельца относится к OS4.0.36.0.XEOCNXM. Если вы пользуетесь Android Auto, перед обновлением проверьте данные проекта для новой версии прошивки. Для каждой версии отдельно проверяются вывод на экран без кабеля и автоматическое подключение после следующего запуска автомобиля.
+
 Независимый тест и проверка на других автомобилях ещё не завершены. HyperOS 036 установлен, работа кнопки ИИ восстановлена; 14 декабря владелец подтвердил, что после обновления интеграции (Fusion 0.12) Android Auto снова работает на 036. Автоматическое подключение после следующего запуска автомобиля ещё не проверено.
 
 Текущий бесплатный тест проводится на стоящем автомобиле с уже настроенным Xiaomi 18 Pro Max China: подключение без USB и адаптера и автоматическое переподключение после следующего запуска автомобиля. Действующая форма требует 036 и Ford Explorer EV (2025). Одно место; без начала загрузки бронь истекает через 24 часа. Результат отправляется вручную через защищённый сервис. Новая установка не требуется. [Условия участия](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/)
 
 ## Italiano
+
+Prima di aggiornare HyperOS, controlla i risultati per la versione di destinazione. La prova del proprietario riguarda OS4.0.36.0.XEOCNXM. Per ogni versione si verificano separatamente la proiezione wireless e la riconnessione automatica al successivo avvio del veicolo.
 
 Restano da verificare altri veicoli e il test indipendente. HyperOS 036 è installato e il tasto IA è stato ripristinato; il 14 dicembre il proprietario ha confermato che Android Auto è tornato a funzionare su 036 dopo l’aggiornamento dell’integrazione (Fusion 0.12). La riconnessione automatica al successivo avvio del veicolo resta da verificare.
 
