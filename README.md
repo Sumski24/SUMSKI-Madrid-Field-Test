@@ -1,9 +1,9 @@
 # SUMSKI Madrid — Independent Android Auto Field Test
 **Deutsch · English · Español · Português · Русский · Italiano**
 
-**Updated / Stand: 2026-12-15.** [Official live test page / Live-Testseite](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/).
+**Updated / Stand: 2026-12-16.** [Official live test page / Live-Testseite](https://sumski-madrid-einzeltest.fabledfudge.chatgpt.site/).
 
-**Button Switch 0.14 · 15 December 2026.** The new diagnostic checks the ChatGPT and Gemini packages, the configured Google voice service, the Google Hotword Enabler module status and the reported hotword permission. On the owner’s Xiaomi 18 Pro Max China running OS4.0.36.0.XEOCNXM, the Gemini “Hey Google” switch was on at 20:54 (Vienna). Voice recognition and hands-free launch still require a separate observation. The field-test invitation lists optional Button Switch 0.12. Participation requires no app installation.
+**Button Switch 0.14 · 15 December 2026.** The new diagnostic checks the ChatGPT and Gemini packages, the configured Google voice service, the Google Hotword Enabler module status and the reported hotword permission. On the owner’s Xiaomi 18 Pro Max China running OS4.0.36.0.XEOCNXM, the Gemini “Hey Google” switch was on at 20:54 (Vienna). On 16 December, the owner confirmed that “Hey Google” opens Gemini hands-free. Speaker identification by Voice Match has not been tested separately. As of 16 December, the tester package includes the optional Button Switch 0.14 APK. Participation requires no app installation.
 
 One free independent test place worldwide. This repository provides project information, not APKs or personal device logs. The broader project concerns original wireless Android Auto on Xiaomi 18 Pro Max China, not a particular car brand. The currently deployed reservation form is still specifically for the Ford Explorer EV (2025) with an already configured phone on firmware OS4.0.36.0.XEOCNXM. Other compatible vehicles are of interest, but are not yet accepted by that form. The tester ZIP includes the guides for OS4.0.36.0.XEOCNXM.
 
@@ -12,7 +12,7 @@ One free independent test place worldwide. This repository provides project info
 | Device | Xiaomi 18 Pro Max China (madrid / M154FF), Android 17, locked bootloader |
 | OS4.0.36.0.XEOCNXM (036) | Installed on owner's device on 11 December; same kernel fingerprint; root session and Button Switch 0.7 confirmed; AI button restored according to owner; on 14 December the owner reported that Android Auto worked again after updating the integration (Fusion app 0.12). Automatic reconnection after the next vehicle start has yet to be verified |
 | Independent test | Independent confirmation of wireless projection and automatic reconnection is pending. |
-| Current download | The reserved tester package includes the German and English vehicle-test guides and the optional SUMSKI Button Switch 0.12 APK. No app installation is required for the .036 vehicle test. |
+| Current download | The reserved tester package includes the German and English vehicle-test guides and the optional SUMSKI Button Switch 0.14 APK. No app installation is required for the .036 vehicle test. |
 | Feedback | Manual via protected test service (currently German only); two separate results for projection and reconnection. DE/EN/RU invitation pages verified reachable. Automatic feedback is disabled in current live status. |
 | Reservation | Expires after 24 hours if no download begins; after download starts, remains reserved for feedback, according to the live page |
 
@@ -22,7 +22,7 @@ Tested kernel (036): `6.18.21-android17-5-g805aa6adea19-abogki576585092-4k`.
 
 ## Deutsch
 
-**Im geschützten Testpaket:** SUMSKI Button Switch 0.12 unterstützt Tastenbelegungen für ChatGPT, MiCTS (Circle to Search) und Screenshots. Auf Madrid .036 mit bestehender Root-Freigabe prüft die App die Android-Auto-Einbindung. Beim bekannten Registrierungsfehler bietet sie einen bestätigungspflichtigen Soft-Reboot an und prüft nach dem Entsperren erneut. Das Ergebnis lässt sich als Bericht teilen.
+**Im geschützten Testpaket:** SUMSKI Button Switch 0.14 unterstützt Tastenbelegungen für ChatGPT, MiCTS (Circle to Search) und Screenshots. Auf Madrid .036 mit bestehender Root-Freigabe prüft die App die Android-Auto-Einbindung. Beim bekannten Registrierungsfehler bietet sie einen bestätigungspflichtigen Soft-Reboot an und prüft nach dem Entsperren erneut. Das Ergebnis lässt sich als Bericht teilen.
 
 Weitere Fahrzeugmodelle und ein unabhängiger Test bleiben offen. HyperOS 036 ist am eigenen Gerät installiert; die KI-Taste wurde wiederhergestellt. Am 14. Dezember meldete der Betreiber, dass Android Auto auf .036 nach dem Update der Einbindung wieder funktioniert (Fusion-App 0.12). Die automatische Wiederverbindung nach dem nächsten Fahrzeugstart ist noch offen.
 
